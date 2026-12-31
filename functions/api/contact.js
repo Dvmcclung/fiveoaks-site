@@ -21,7 +21,8 @@ export async function onRequestPost({ request, env }) {
     headers: { 'Content-Type': 'application/json', Accept: 'application/json', Origin: 'https://fiveoaks.solutions', Referer: 'https://fiveoaks.solutions/call' },
     body: JSON.stringify(body),
   });
-  let detail = ''; try { detail = (await r.json()).message || ''; } catch {}
-  return json({ ok: r.ok, detail }, r.ok ? 200 : 502);
+  const raw = await r.text(); let detail = ''; let ok = r.ok;
+  try { const j = JSON.parse(raw); detail = j.message || ''; if (j.success === 'false' || j.success === false) ok = false; } catch { detail = 'status ' + r.status + ': ' + raw.slice(0, 160); }
+  return json({ ok, detail }, ok ? 200 : 502);
 }
 const json = (o, s = 200) => new Response(JSON.stringify(o), { status: s, headers: { 'Content-Type': 'application/json' } });

@@ -4,7 +4,7 @@
  // Calls that are over disappear by themselves.
  $$('[data-ends]').forEach(li => { li.hidden = new Date(li.dataset.ends) < new Date() });
 
- // The message form. FormSubmit emails each message to the address on Dale's account there.
+ // The message form. Formspree emails each message to the address on Dale's account there.
  // Its address is set in build.py. Dale's email address must never appear on the site.
  const form = $('#hello');
  if (form) {
