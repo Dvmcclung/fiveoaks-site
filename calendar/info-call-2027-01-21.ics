@@ -9,8 +9,8 @@ DTSTART:20270121T230000Z
 DTEND:20270121T233000Z
 SUMMARY:Five Oaks info call
 LOCATION:Online
-DESCRIPTION:A free 30-minute group call about Fireflies. To get the video
-  link\, sign up at https://fiveoaks.solutions/call
+DESCRIPTION:A free 30-minute group call about Fireflies. We email the vid
+ eo link to everyone who signs up at https://fiveoaks.solutions/call
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
