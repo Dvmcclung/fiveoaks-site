@@ -1,14 +1,59 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>FiveOaks</title>
-<style>
-body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#0f1a14;color:#e9efe9;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;text-align:center;padding:2rem}
-main{max-width:34rem}h1{font-size:2.4rem;margin:0 0 .5rem;letter-spacing:.02em}
-p{line-height:1.6;color:#b9c7bc}.tag{color:#f2c14e;font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:.85rem}
-</style></head>
-<body><main>
-<div class="tag">Coming soon</div>
-<h1>FiveOaks</h1>
-<p>Hands-on evenings for curious adults: small electronics, glowing lights, and a little AI, all built together.<br>No experience and no soldering needed.</p>
-<p>First sessions are being planned now.</p>
-</main></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Five Oaks: build something that lights up</title>
+<meta name="description" content="Small, friendly evenings where adults build simple electronics together. No soldering, no experience needed.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="Five Oaks: build something that lights up">
+<meta property="og:description" content="Small, friendly evenings where adults build simple electronics together. No soldering, no experience needed.">
+<meta property="og:image" content="https://fiveoaks.solutions/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="index">
+
+<header class="top"><div class="wrap"><a href="index.html"><img src="img/mark.svg" alt="Five Oaks home"></a><nav aria-label="Main"><a href="events.html">Events</a><a href="call.html">Info call</a><a href="about.html">About</a></nav></div></header>
+<main>
+<div class="hero">
+ <picture>
+  <source media="(max-width:760px)" srcset="img/hero-tall.webp">
+  <img class="scene" src="img/hero-wide.webp" alt="Five oak trees at dusk with small warm lights glowing among their leaves">
+ </picture>
+ <div class="wrap pitch">
+  <h1>Build something that lights up.</h1>
+  <p>Small, friendly evenings where adults build simple electronics together. No soldering, no experience needed.</p>
+  <div class="acts"><a class="btn" href="call.html">Join a free info call</a><a class="more" href="fireflies.html">See the first event</a></div>
+ </div>
+</div>
+<section class="wrap block">
+ <h2>How an evening works</h2>
+ <ul class="steps">
+  <li><img src="img/step-build.webp" width="720" height="648" alt=""><div><h3>Build it</h3><p>Press the parts into a board by hand. Nothing hot, nothing permanent, easy to fix.</p></div></li>
+  <li><img src="img/step-on.webp" width="720" height="648" alt=""><div><h3>Switch it on</h3><p>Plug it in and what you made comes to life in front of you.</p></div></li>
+  <li><img src="img/step-room.webp" width="720" height="648" alt=""><div><h3>Watch the room join in</h3><p>Everyone's builds connect, and the room does something no single one could.</p></div></li>
+ </ul>
+</section>
+<section class="fire">
+ <div class="wrap two">
+  <img src="img/fireflies.webp" width="1000" height="856" alt="Three oak-leaf lanterns glowing amber">
+  <div>
+   <h2>First event: Fireflies</h2>
+   <p>Build a small light that listens to the lights around it. They start out scattered. Then, with no one in charge, the whole room begins to flash as one.</p>
+   <p class="when">Saturday, February 13, 2027, 6 to 8 pm ET. In person.</p>
+   <a class="btn" href="fireflies.html">About this event</a>
+  </div>
+ </div>
+</section>
+ <section class="join" id="join">
+  <div class="wrap">
+   <div><h2>Meet us before you decide</h2><p>Join a free group call. See who runs the evenings, ask anything, and tell us where you live so we can pick a place that suits most people.</p></div>
+   <div class="cta"><a class="btn" href="call.html">Join a free info call</a></div>
+  </div>
+ </section>
+</main>
+<footer><div class="wrap"><img src="img/mark.svg" alt="Five Oaks"><nav aria-label="Footer"><a href="events.html">Events</a><a href="call.html">Info call</a><a href="about.html">About</a><a href="policies.html">Refunds and privacy</a></nav></div></footer>
+<script src="site.js"></script>
+</body>
+</html>
