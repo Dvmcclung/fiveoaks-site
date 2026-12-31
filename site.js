@@ -4,8 +4,7 @@
  // Calls that are over disappear by themselves.
  $$('[data-ends]').forEach(li => { li.hidden = new Date(li.dataset.ends) < new Date() });
 
- // The message form. Formspree emails each message to the address on Dale's account there.
- // Its address is set in build.py. Dale's email address must never appear on the site.
+ // The message form. _worker.js stores each message privately. No email address of ours may appear on the site.
  const form = $('#hello');
  if (form) {
   const note = $('#note'), send = form.querySelector('button');
@@ -17,11 +16,10 @@
    send.disabled = true; note.textContent = 'Sending...';
    try {
     const r = await fetch(form.dataset.to, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-     body: JSON.stringify({ _subject: calls.length ? `Info call: ${calls.join(' and ')}` : 'Message from the Five Oaks website',
-      name: d.get('name'), email: d.get('email'), 'ZIP code': d.get('zip') || 'not given', 'Info calls': calls.join(', ') || 'none chosen', message: text || '(no message)' }) });
+     body: JSON.stringify({ name: d.get('name'), email: d.get('email'), zip: d.get('zip'), calls, message: text, website: d.get('website') }) });
     if (!r.ok) throw new Error(r.status);
     form.reset();
-    note.textContent = calls.length ? `Thank you, we've got you down for ${calls.join(' and ')}. If you haven't yet, add it to your calendar above.` : "Thank you, your message is on its way. We'll reply by email.";
+    note.textContent = calls.length ? `Thank you, we've got you down for ${calls.join(' and ')}. If you haven't yet, add it to your calendar above. We'll email you the video link before the call.` : "Thank you, your message is on its way. We'll reply by email.";
    } catch { note.textContent = "Sorry, that didn't send. What you wrote is still here, so please try again in a minute." }
    send.disabled = false;
   });

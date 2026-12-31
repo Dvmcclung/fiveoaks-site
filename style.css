@@ -103,3 +103,4 @@ fieldset{border:0;margin:20px 0 0;padding:0}legend{font-weight:600;padding:0;mar
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .plain{line-height:1.45}.plain~.cal{padding-left:0}.soon{margin-top:14px}
+.trap{position:absolute;left:-9999px}
